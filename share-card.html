@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MVF X Banner</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        width: 1200px;
+        height: 675px;
+        margin: 0;
+        overflow: hidden;
+        background: #050505;
+        color: white;
+        font-family: Impact, Haettenschweiler, "Arial Black", sans-serif;
+      }
+
+      .card {
+        position: relative;
+        width: 1200px;
+        height: 675px;
+        overflow: hidden;
+        border: 8px solid #26ff00;
+        background: #050505;
+      }
+
+      .card::before {
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(90deg, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.1) 58%, rgba(0, 0, 0, 0.78)),
+          url("/assets/belt.png") center / cover;
+        content: "";
+      }
+
+      .card::after {
+        position: absolute;
+        inset: 0;
+        background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.1) 0 1px, transparent 1px 5px);
+        content: "";
+        mix-blend-mode: overlay;
+      }
+
+      .copy {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        align-content: center;
+        width: 650px;
+        height: 100%;
+        padding: 70px;
+      }
+
+      .live {
+        width: max-content;
+        border: 3px solid #26ff00;
+        padding: 14px 18px 10px;
+        color: #26ff00;
+        background: rgba(0, 0, 0, 0.72);
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+        font-size: 24px;
+        font-weight: 950;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 34px 0 0;
+        color: #fff;
+        font-size: 190px;
+        line-height: 0.78;
+        text-shadow: 7px 7px 0 #ff0a7a, 13px 13px 0 #080808;
+      }
+
+      h2 {
+        margin: 12px 0 0;
+        color: #26ff00;
+        font-size: 58px;
+        line-height: 0.88;
+        text-shadow: 0 0 28px rgba(38, 255, 0, 0.72);
+      }
+
+      p {
+        max-width: 560px;
+        margin: 26px 0 0;
+        color: #fff;
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+        font-size: 26px;
+        font-weight: 900;
+        line-height: 1.25;
+      }
+
+      b {
+        color: #ffe600;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <section class="copy">
+        <div class="live">Live / Unclaimed</div>
+        <h1>MVF</h1>
+        <h2>The Unclaimed Belt</h2>
+        <p><b>1%</b> goes in. Only Jake can claim. Everyone can watch.</p>
+      </section>
+    </main>
+  </body>
+</html>

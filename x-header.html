@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MVF X Header</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        width: 1500px;
+        height: 500px;
+        margin: 0;
+        overflow: hidden;
+        background: #050505;
+        color: #fff;
+        font-family: Impact, Haettenschweiler, "Arial Black", sans-serif;
+      }
+
+      .banner {
+        position: relative;
+        width: 1500px;
+        height: 500px;
+        overflow: hidden;
+        border: 8px solid #26ff00;
+        background: #050505;
+      }
+
+      .banner::before {
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(90deg, rgba(0, 0, 0, 0.94) 0%, rgba(0, 0, 0, 0.7) 35%, rgba(0, 0, 0, 0.12) 70%, rgba(0, 0, 0, 0.78) 100%),
+          url("/assets/belt.png") 70% 50% / cover;
+        content: "";
+        filter: saturate(1.16) contrast(1.08);
+      }
+
+      .banner::after {
+        position: absolute;
+        inset: 0;
+        background:
+          repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.12) 0 1px, transparent 1px 5px),
+          radial-gradient(circle at 65% 50%, rgba(255, 10, 122, 0.22), transparent 330px);
+        content: "";
+        mix-blend-mode: overlay;
+      }
+
+      .copy {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        align-content: center;
+        width: 650px;
+        height: 100%;
+        padding: 46px 64px;
+      }
+
+      .status {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+      }
+
+      .status span,
+      .url,
+      p {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+        font-weight: 950;
+        text-transform: uppercase;
+      }
+
+      .status span {
+        border: 3px solid currentColor;
+        padding: 11px 14px 8px;
+        background: rgba(0, 0, 0, 0.72);
+        font-size: 18px;
+      }
+
+      .status span:first-child {
+        color: #26ff00;
+      }
+
+      .status span:nth-child(2) {
+        color: #ff0a7a;
+      }
+
+      h1 {
+        margin: 24px 0 0;
+        color: #fff;
+        font-size: 152px;
+        line-height: 0.78;
+        text-shadow: 7px 7px 0 #ff0a7a, 13px 13px 0 #080808;
+      }
+
+      h2 {
+        margin: 8px 0 0;
+        color: #26ff00;
+        font-size: 52px;
+        line-height: 0.88;
+        text-shadow: 0 0 28px rgba(38, 255, 0, 0.72);
+      }
+
+      p {
+        width: 560px;
+        margin: 20px 0 0;
+        color: #fff;
+        font-size: 23px;
+        line-height: 1.2;
+      }
+
+      b {
+        color: #ffe600;
+      }
+
+      .url {
+        position: absolute;
+        right: 54px;
+        bottom: 36px;
+        z-index: 1;
+        border: 2px solid #ffe600;
+        padding: 12px 16px 9px;
+        color: #ffe600;
+        background: rgba(0, 0, 0, 0.72);
+        font-size: 22px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="banner">
+      <section class="copy">
+        <div class="status">
+          <span>Live on Vybes</span>
+          <span>Unclaimed Belt</span>
+        </div>
+        <h1>MVF</h1>
+        <h2>Most Valuable Fans</h2>
+        <p><b>1%</b> of every swap builds the fan vault. If he claims it, history. If not, fans decide.</p>
+      </section>
+      <div class="url">mvfans.fun</div>
+    </main>
+  </body>
+</html>

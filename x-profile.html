@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MVF X Profile</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        width: 1024px;
+        height: 1024px;
+        margin: 0;
+        overflow: hidden;
+        background: #050505;
+        color: #fff;
+        font-family: Impact, Haettenschweiler, "Arial Black", sans-serif;
+      }
+
+      .avatar {
+        position: relative;
+        display: grid;
+        width: 1024px;
+        height: 1024px;
+        overflow: hidden;
+        place-items: center;
+        background:
+          radial-gradient(circle at 50% 50%, rgba(255, 10, 122, 0.22), transparent 380px),
+          #050505;
+      }
+
+      .avatar::before {
+        position: absolute;
+        inset: -80px;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.22), rgba(0, 0, 0, 0.42)),
+          url("/assets/belt.png") center / cover;
+        content: "";
+        filter: blur(2px) saturate(1.25) contrast(1.08);
+        opacity: 0.72;
+      }
+
+      .avatar::after {
+        position: absolute;
+        inset: 0;
+        background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.1) 0 2px, transparent 2px 8px);
+        content: "";
+        mix-blend-mode: overlay;
+      }
+
+      .coin {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        width: 820px;
+        height: 820px;
+        border: 28px solid #26ff00;
+        border-radius: 50%;
+        place-items: center;
+        background:
+          radial-gradient(circle at 50% 42%, rgba(255, 230, 0, 0.18), transparent 300px),
+          linear-gradient(135deg, rgba(255, 10, 122, 0.24), rgba(0, 0, 0, 0.88) 50%, rgba(38, 255, 0, 0.16)),
+          rgba(0, 0, 0, 0.88);
+        box-shadow:
+          0 0 0 16px #050505,
+          0 0 0 28px #ff0a7a,
+          0 0 86px rgba(38, 255, 0, 0.54),
+          inset 0 0 90px rgba(255, 10, 122, 0.22);
+      }
+
+      .coin::before {
+        position: absolute;
+        inset: 54px;
+        border: 8px solid rgba(255, 230, 0, 0.92);
+        border-radius: 50%;
+        content: "";
+        box-shadow: inset 0 0 48px rgba(255, 230, 0, 0.18);
+      }
+
+      .coin::after {
+        position: absolute;
+        inset: 96px;
+        border: 4px dashed rgba(255, 255, 255, 0.28);
+        border-radius: 50%;
+        content: "";
+      }
+
+      .copy {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0;
+        color: #fff;
+        font-size: 294px;
+        line-height: 0.72;
+        letter-spacing: 0;
+        text-shadow:
+          10px 10px 0 #ff0a7a,
+          20px 20px 0 #050505,
+          0 0 42px rgba(255, 255, 255, 0.36);
+      }
+
+      h2,
+      p {
+        margin: 0;
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+        font-weight: 950;
+        letter-spacing: 0;
+        text-transform: uppercase;
+      }
+
+      h2 {
+        margin-top: 28px;
+        color: #26ff00;
+        font-size: 42px;
+        text-shadow: 0 0 28px rgba(38, 255, 0, 0.7);
+      }
+
+      p {
+        margin-top: 20px;
+        color: #ffe600;
+        font-size: 32px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="avatar">
+      <section class="coin">
+        <div class="copy">
+          <h1>MVF</h1>
+          <h2>Most Valuable Fans</h2>
+          <p>Fan Vault</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
